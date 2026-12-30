@@ -1,0 +1,7 @@
+﻿checkpoints/
+saved_models/
+notebooks/checkpoints/
+notebooks/saved_models/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
