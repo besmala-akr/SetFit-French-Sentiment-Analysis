@@ -1,0 +1,10 @@
+setfit==1.2.0
+sentence-transformers==6.3.0
+transformers==5.27.1
+datasets
+torch==2.6.0
+scikit-learn
+pandas
+numpy
+matplotlib
+jupyter
